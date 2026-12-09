@@ -1,0 +1,2936 @@
+{
+ "geradoEm": "2026-12-09",
+ "fonte": "Banco e API oficiais da Receita Federal",
+ "versaoBanco": {
+  "version": "0074",
+  "description": "ajustes vigencia cindop",
+  "installed_on": "2026-12-09 15:11:29.204"
+ },
+ "documentos": [
+  {
+   "tpDoc": "55",
+   "sigla": "NF-e",
+   "descricao": "Nota Fiscal Eletrônica",
+   "vocabulario": "CRT",
+   "maximoItens": null,
+   "admiteIS": true,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpDoc": "57",
+   "sigla": "CT-e",
+   "descricao": "Conhecimento de Transporte Eletrônico",
+   "vocabulario": "CRT",
+   "maximoItens": null,
+   "admiteIS": true,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpDoc": "62",
+   "sigla": "NFCom",
+   "descricao": "Nota Fiscal de Fatura de Serviços de Comunicação Eletrônica",
+   "vocabulario": "CRT",
+   "maximoItens": null,
+   "admiteIS": true,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpDoc": "63",
+   "sigla": "BP-e",
+   "descricao": "Bilhete de Passagem Eletrônico",
+   "vocabulario": "CRT",
+   "maximoItens": null,
+   "admiteIS": true,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpDoc": "65",
+   "sigla": "NFC-e",
+   "descricao": "Nota Fiscal de Consumidor Eletrônica",
+   "vocabulario": "CRT",
+   "maximoItens": null,
+   "admiteIS": true,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpDoc": "67",
+   "sigla": "CT-e OS",
+   "descricao": "Conhecimento de Transporte Eletrônico para Outros Serviços ",
+   "vocabulario": "CRT",
+   "maximoItens": null,
+   "admiteIS": true,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpDoc": "91",
+   "sigla": "NFS-e",
+   "descricao": "Nota Fiscal de Serviços Eletrônica",
+   "vocabulario": "NFSE",
+   "maximoItens": 1,
+   "admiteIS": false,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpDoc": "93",
+   "sigla": "BP-e TM",
+   "descricao": "Bilhete de Passagem Eletrônico de Transporte Metropolitano",
+   "vocabulario": "CRT",
+   "maximoItens": null,
+   "admiteIS": true,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  }
+ ],
+ "tiposReceitaBruta": [
+  {
+   "tpRBSN": 0,
+   "descricao": "Não é receita bruta",
+   "vocabulario": null,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 0,
+   "descricao": "Não é receita bruta",
+   "vocabulario": "NFSE",
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 1,
+   "descricao": "Receita bruta - interna",
+   "vocabulario": null,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 1,
+   "descricao": "Receita bruta - interna",
+   "vocabulario": "NFSE",
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 2,
+   "descricao": "Receita bruta - interna sem cálculo de IBS e CBS",
+   "vocabulario": null,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 2,
+   "descricao": "Receita bruta - interna sem cálculo de IBS e CBS",
+   "vocabulario": "NFSE",
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 3,
+   "descricao": "Receita bruta - exportação direta",
+   "vocabulario": null,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 3,
+   "descricao": "Receita bruta - exportação direta",
+   "vocabulario": "NFSE",
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 4,
+   "descricao": "Receita bruta - exportação indireta",
+   "vocabulario": null,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 4,
+   "descricao": "Receita bruta - exportação indireta",
+   "vocabulario": "NFSE",
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 5,
+   "descricao": "Receita bruta - mercado interno e exportação",
+   "vocabulario": null,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 5,
+   "descricao": "Receita bruta - mercado interno e exportação",
+   "vocabulario": "NFSE",
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 9,
+   "descricao": "Fornecimento incompatível com SN",
+   "vocabulario": null,
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  },
+  {
+   "tpRBSN": 9,
+   "descricao": "Fornecimento incompatível com SN",
+   "vocabulario": "NFSE",
+   "inicioVigencia": "2027-01-01",
+   "fimVigencia": null
+  }
+ ],
+ "classificacoes": [
+  {
+   "cClassTrib": "000001",
+   "descricao": "Situações tributadas integralmente pelo IBS e CBS.",
+   "cst": "000",
+   "cstDescricao": "Tributação integral",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "57",
+    "62",
+    "63",
+    "65",
+    "66",
+    "67",
+    "75",
+    "76",
+    "83",
+    "91",
+    "95",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "000002",
+   "descricao": "Exploração de via",
+   "cst": "000",
+   "cstDescricao": "Tributação integral",
+   "nomenclatura": "NBS",
+   "tpRBSN": 1,
+   "documentos": [
+    "92"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "000003",
+   "descricao": "Regime automotivo - projetos incentivados (art. 311)",
+   "cst": "000",
+   "cstDescricao": "Tributação integral",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "000004",
+   "descricao": "Regime automotivo - projetos incentivados (art. 312)",
+   "cst": "000",
+   "cstDescricao": "Tributação integral",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "000005",
+   "descricao": "Operação com EAC destinado à mistura com gasolina A, mas com saída do biocombustível com destinação diversa",
+   "cst": "000",
+   "cstDescricao": "Tributação integral",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "000006",
+   "descricao": "Situações tributadas integralmente pelo IBS e CBS realizadas por autônomo",
+   "cst": "000",
+   "cstDescricao": "Tributação integral",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "010001",
+   "descricao": "Operações do FGTS não realizadas pela Caixa Econômica Federal",
+   "cst": "010",
+   "cstDescricao": "Tributação com alíquotas uniformes",
+   "nomenclatura": "NBS",
+   "tpRBSN": 9,
+   "documentos": [
+    "91",
+    "94"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "010002",
+   "descricao": "Operações do serviço financeiro",
+   "cst": "010",
+   "cstDescricao": "Tributação com alíquotas uniformes",
+   "nomenclatura": "NBS",
+   "tpRBSN": 1,
+   "documentos": [
+    "91",
+    "94"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "011001",
+   "descricao": "Planos de assistência funerária.",
+   "cst": "011",
+   "cstDescricao": "Tributação com alíquotas uniformes reduzidas",
+   "nomenclatura": "NBS",
+   "tpRBSN": 1,
+   "documentos": [
+    "94"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "011002",
+   "descricao": "Planos de assistência à saúde",
+   "cst": "011",
+   "cstDescricao": "Tributação com alíquotas uniformes reduzidas",
+   "nomenclatura": "NBS",
+   "tpRBSN": 1,
+   "documentos": [
+    "94"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "011003",
+   "descricao": "Intermediação de planos de assistência à saúde",
+   "cst": "011",
+   "cstDescricao": "Tributação com alíquotas uniformes reduzidas",
+   "nomenclatura": "NBS",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "011004",
+   "descricao": "Concursos e prognósticos",
+   "cst": "011",
+   "cstDescricao": "Tributação com alíquotas uniformes reduzidas",
+   "nomenclatura": "NBS",
+   "tpRBSN": 1,
+   "documentos": [
+    "94"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "011005",
+   "descricao": "Planos de assistência à saúde de animais domésticos",
+   "cst": "011",
+   "cstDescricao": "Tributação com alíquotas uniformes reduzidas",
+   "nomenclatura": "NBS",
+   "tpRBSN": 1,
+   "documentos": [
+    "94"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200001",
+   "descricao": "Serviços de transporte de bens até as zonas de processamento de exportação e bens exportados a partir das zonas de processamento de exportação",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 3,
+   "documentos": [
+    "57",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200002",
+   "descricao": "Fornecimento ou importação para produtor rural não contribuinte ou TAC",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200003",
+   "descricao": "Vendas de produtos destinados à alimentação humana (Anexo I)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200004",
+   "descricao": "Fornecimento de dispositivos médicos (Anexo XII)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200005",
+   "descricao": "Fornecimento de dispositivos médicos para órgãos da administração pública e entidades de saúde imunes (Anexo IV)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200006",
+   "descricao": "Situação de emergência de saúde pública reconhecida pelo Poder público",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200007",
+   "descricao": "Fornecimento dos dispositivos de acessibilidade próprios para pessoas com deficiência (Anexo XIII)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200008",
+   "descricao": "Fornecimento dos dispositivos de acessibilidade próprios para pessoas com deficiência adquiridos por órgãos da administração pública (Anexo V)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200009",
+   "descricao": "Fornecimento dos medicamentos registrados na Anvisa",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "95",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200010",
+   "descricao": "Fornecimento dos medicamentos registrados na Anvisa, adquiridos por órgãos da administração pública",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200011",
+   "descricao": "Fornecimento das composições para nutrição enteral e parenteral quando adquiridas por órgãos da administração pública (Anexo VI)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200012",
+   "descricao": "Situação de emergência de saúde pública reconhecida pelo Poder público",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200013",
+   "descricao": "Fornecimento de tampões higiênicos, absorventes higiênicos internos ou externos",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200014",
+   "descricao": "Fornecimento dos produtos hortícolas, frutas e ovos (Anexo XV)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200015",
+   "descricao": "Venda de automóveis de passageiros de fabricação nacional adquiridos por motoristas profissionais ou pessoas com deficiência",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200016",
+   "descricao": "Prestação de serviços de pesquisa e desenvolvimento por Instituição Científica, Tecnológica e de Inovação (ICT)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS",
+   "tpRBSN": 9,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200017",
+   "descricao": "Operações relacionadas ao FGTS",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS",
+   "tpRBSN": 9,
+   "documentos": [
+    "91",
+    "94"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200018",
+   "descricao": "Operações de resseguro e retrocessão",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS",
+   "tpRBSN": 9,
+   "documentos": [
+    "94"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200019",
+   "descricao": "Importador dos serviços financeiros contribuinte",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS",
+   "tpRBSN": 0,
+   "documentos": [
+    "91",
+    "94"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200020",
+   "descricao": "Operação praticada por sociedades cooperativas optantes por regime específico do IBS e CBS",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "57",
+    "65",
+    "66",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200021",
+   "descricao": "Serviços de transporte público coletivo de passageiros ferroviário e hidroviário",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS",
+   "tpRBSN": 1,
+   "documentos": [
+    "91",
+    "93"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200022",
+   "descricao": "Operação originada fora da ZFM que destine bem material industrializado a contribuinte estabelecido na ZFM",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200023",
+   "descricao": "Operação realizada por indústria incentivada que destine bem material intermediário para outra indústria incentivada na ZFM",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200024",
+   "descricao": "Operação originada fora das Áreas de Livre Comércio destinadas a contribuinte estabelecido nas Áreas de Livre Comércio",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200025",
+   "descricao": "Fornecimento dos serviços de educação relacionados ao Programa Universidade para Todos (Prouni)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200026",
+   "descricao": "Locação de imóveis localizados nas zonas reabilitadas",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200027",
+   "descricao": "Operações de locação, cessão onerosa e arrendamento de bens imóveis",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200028",
+   "descricao": "Fornecimento dos serviços de educação (Anexo II)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200029",
+   "descricao": "Fornecimento dos serviços de saúde humana (Anexo III)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200030",
+   "descricao": "Venda dos dispositivos médicos (Anexo IV)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200031",
+   "descricao": "Fornecimento dos dispositivos de acessibilidade próprios para pessoas com deficiência (Anexo V)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200032",
+   "descricao": "Fornecimento dos medicamentos registrados na Anvisa ou produzidos por farmácias de manipulação, ressalvados os medicamentos sujeitos à alíquota zero",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "95",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200033",
+   "descricao": "Fornecimento das composições para nutrição enteral e parenteral (Anexo VI)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200034",
+   "descricao": "Fornecimento dos alimentos destinados ao consumo humano (Anexo VII)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200035",
+   "descricao": "Fornecimento dos produtos de higiene pessoal e limpeza (Anexo VIII)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200036",
+   "descricao": "Fornecimento de produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200037",
+   "descricao": "Fornecimento de serviços ambientais de conservação ou recuperação da vegetação nativa",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200038",
+   "descricao": "Fornecimento dos insumos agropecuários e aquícolas (Anexo IX)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200039",
+   "descricao": "Fornecimento dos bens e serviços relacionados com produções nacionais artísticas, culturais, de eventos, jornalísticas e audiovisuais (Anexo X)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200040",
+   "descricao": "Fornecimento de serviços de comunicação institucional à administração pública",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200041",
+   "descricao": "Fornecimento de serviço de educação desportiva (art. 141. I)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200042",
+   "descricao": "Fornecimento de serviço de gestão e exploração do desporto (art. 141. II)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200043",
+   "descricao": "Fornecimento à administração pública dos serviços e dos bens relativos à soberania (Anexo XI)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "62",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200044",
+   "descricao": "Operações e prestações de serviços de segurança da informação e segurança cibernética desenvolvidos por sociedade que tenha sócio brasileiro (Anexo XI)",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "62",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200045",
+   "descricao": "Operações relacionadas a projetos de reabilitação urbana de zonas históricas e de áreas críticas de recuperação e reconversão urbanística",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "77",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200046",
+   "descricao": "Operações com bens imóveis",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "77",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200047",
+   "descricao": "Bares e Restaurantes",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200048",
+   "descricao": "Hotelaria, Parques de Diversão e Parques Temáticos",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200049",
+   "descricao": "Transporte coletivo de passageiros rodoviário, ferroviário e hidroviário",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "63"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200050",
+   "descricao": "Serviços de transporte aéreo regional coletivo de passageiros ou de carga",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "57",
+    "67",
+    "83"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200051",
+   "descricao": "Agências de Turismo",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200052",
+   "descricao": "Prestação de serviços de profissões intelectuais",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200053",
+   "descricao": "Fornecimento de medicamentos registrados na Anvisa, quando  classificados como soros ou vacinas",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "95",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200054",
+   "descricao": "Fornecimento de bem material pela cooperativa de produção agropecuária a associado não sujeito ao regime regular do IBS e da CBS",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55",
+    "65",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200055",
+   "descricao": "Fornecimento dos serviços com redução de alíquota de 60% realizado por autônomo",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "200056",
+   "descricao": "Fornecimento dos serviços com redução de alíquota de 30% realizado por autônomo",
+   "cst": "200",
+   "cstDescricao": "Alíquota reduzida",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "220001",
+   "descricao": "Incorporação imobiliária submetida ao regime especial de tributação",
+   "cst": "220",
+   "cstDescricao": "Alíquota fixa",
+   "nomenclatura": "NCM",
+   "tpRBSN": 9,
+   "documentos": [],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": "2026-01-01"
+  },
+  {
+   "cClassTrib": "220002",
+   "descricao": "Incorporação imobiliária submetida ao regime especial de tributação",
+   "cst": "220",
+   "cstDescricao": "Alíquota fixa",
+   "nomenclatura": "NCM",
+   "tpRBSN": 9,
+   "documentos": [],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": "2026-01-01"
+  },
+  {
+   "cClassTrib": "220003",
+   "descricao": "Alienação de imóvel decorrente de parcelamento do solo",
+   "cst": "220",
+   "cstDescricao": "Alíquota fixa",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": "2026-01-01"
+  },
+  {
+   "cClassTrib": "221001",
+   "descricao": "Locação, cessão onerosa ou arrendamento de bem imóvel com alíquota sobre a receita bruta",
+   "cst": "221",
+   "cstDescricao": "Alíquota fixa proporcional",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "221002",
+   "descricao": "Incorporação imobiliária submetida ao regime especial de tributação",
+   "cst": "221",
+   "cstDescricao": "Alíquota fixa proporcional",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "77"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "221003",
+   "descricao": "Incorporação imobiliária submetida ao regime especial de tributação",
+   "cst": "221",
+   "cstDescricao": "Alíquota fixa proporcional",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "77"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "221004",
+   "descricao": "Alienação de imóvel decorrente de parcelamento do solo",
+   "cst": "221",
+   "cstDescricao": "Alíquota fixa proporcional",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "77"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "222001",
+   "descricao": "Transporte internacional de passageiros, caso os trechos de ida e volta sejam vendidos em conjunto",
+   "cst": "222",
+   "cstDescricao": "Redução de Base de Cálculo",
+   "nomenclatura": "NBS",
+   "tpRBSN": 5,
+   "documentos": [
+    "63",
+    "67",
+    "83"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "400001",
+   "descricao": "Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário",
+   "cst": "400",
+   "cstDescricao": "Isenção",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "63",
+    "91",
+    "93"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "400002",
+   "descricao": "Fornecimento de serviços de transporte público coletivo de passageiros rodoviário e metroviário com medição por quilômetro rodado",
+   "cst": "400",
+   "cstDescricao": "Isenção",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "67"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "400003",
+   "descricao": "Bagagens",
+   "cst": "400",
+   "cstDescricao": "Isenção",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "95",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "400004",
+   "descricao": "Remessas internacionais",
+   "cst": "400",
+   "cstDescricao": "Isenção",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "95",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410001",
+   "descricao": "Fornecimento de bonificações quando constem no documento fiscal e que não dependam de evento posterior",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "57",
+    "62",
+    "63",
+    "65",
+    "66",
+    "67",
+    "75",
+    "76",
+    "77",
+    "83",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410002",
+   "descricao": "Transferências entre estabelecimentos pertencentes ao mesmo contribuinte",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410003",
+   "descricao": "Doações e amostras grátis sem contraprestação em benefício do doador",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "57",
+    "62",
+    "63",
+    "65",
+    "66",
+    "67",
+    "75",
+    "76",
+    "77",
+    "83",
+    "91",
+    "94",
+    "95",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410004",
+   "descricao": "Exportações de bens e serviços",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 3,
+   "documentos": [
+    "55",
+    "57",
+    "62",
+    "63",
+    "66",
+    "67",
+    "83",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410005",
+   "descricao": "Fornecimentos realizados pela União, pelos Estados, pelo Distrito Federal e pelos Municípios",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55",
+    "65",
+    "75",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410006",
+   "descricao": "Fornecimentos realizados por entidades religiosas e templos de qualquer culto",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55",
+    "65",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410007",
+   "descricao": "Fornecimentos realizados por partidos políticos, entidades sindicais e instituições de educação e de assistência social",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55",
+    "65",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410008",
+   "descricao": "Fornecimentos de livros, jornais, periódicos e do papel destinado a sua impressão",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 2,
+   "documentos": [
+    "55",
+    "62",
+    "65",
+    "91",
+    "95",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410009",
+   "descricao": "Fornecimentos de fonogramas e videofonogramas musicais produzidos no Brasil",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 2,
+   "documentos": [
+    "55",
+    "62",
+    "65",
+    "91",
+    "95",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410010",
+   "descricao": "Fornecimentos de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 2,
+   "documentos": [
+    "62",
+    "91",
+    "94"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410011",
+   "descricao": "Fornecimentos de ouro, quando definido em lei como ativo financeiro ou instrumento cambial",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 2,
+   "documentos": [],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410012",
+   "descricao": "Fornecimento de condomínio edilício não optante pelo regime regular",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55",
+    "65",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410013",
+   "descricao": "Exportações de combustíveis",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 3,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410014",
+   "descricao": "Fornecimento de produtor rural não contribuinte",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410015",
+   "descricao": "Fornecimento por transportador autônomo não contribuinte",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "57",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410016",
+   "descricao": "Fornecimento ou aquisição de resíduos sólidos",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410017",
+   "descricao": "Aquisição de bem móvel com crédito presumido sob condição de revenda realizada",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410018",
+   "descricao": "Operações relacionadas aos fundos garantidores e executores de políticas públicas",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "77",
+    "94"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410019",
+   "descricao": "Exclusão da gorjeta na base de cálculo no fornecimento de alimentação",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410020",
+   "descricao": "Exclusão do valor de intermediação na base de cálculo no fornecimento de alimentação",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "65"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410021",
+   "descricao": "Contribuição de que trata o art. 149-A da Constituição Federal",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "66"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410022",
+   "descricao": "Consolidação da propriedade do bem pelo credor",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "77"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410023",
+   "descricao": "Alienação de bens móveis ou imóveis que tenham sido objeto de garantia em que o prestador da garantia não seja contribuinte",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55",
+    "77"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410024",
+   "descricao": "Consolidação da propriedade do bem pelo grupo de consórcio",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "77"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410025",
+   "descricao": "Alienação de bem que tenha sido objeto de garantia em que o prestador da garantia não seja contribuinte",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55",
+    "77"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410026",
+   "descricao": "Doação e amostras grátis com anulação de crédito",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "57",
+    "62",
+    "63",
+    "65",
+    "66",
+    "67",
+    "75",
+    "76",
+    "77",
+    "83",
+    "91",
+    "94"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410027",
+   "descricao": "Exportação de serviço ou de bem imaterial",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS",
+   "tpRBSN": 3,
+   "documentos": [
+    "55",
+    "57",
+    "67",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410028",
+   "descricao": "Operações com bens imóveis realizadas por pessoas físicas não consideradas contribuintes",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS",
+   "tpRBSN": 9,
+   "documentos": [],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410029",
+   "descricao": "Operações acobertadas somente pelo ICMS",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "65"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410030",
+   "descricao": "Estorno de crédito por perecimento, deteriorização, roubo, furto ou extravio.",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410031",
+   "descricao": "Fornecimento em período anterior ao início de vigência de incidências de CBS e IBS",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "62",
+    "66",
+    "75",
+    "76"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410032",
+   "descricao": "Tributos incidentes na operação que não integram a base de cálculo do IBS e da CBS",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "62",
+    "66",
+    "75",
+    "76"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410033",
+   "descricao": "Operações de Fundos de Investimento Imobiliário (FII) e Fundos de Investimento nas Cadeias Produtivas do Agronegócio (Fiagro)",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "77",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410034",
+   "descricao": "Operações de fundos de investimento",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 9,
+   "documentos": [],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410035",
+   "descricao": "Fornecimento realizado por nanoempreendedor",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55",
+    "57",
+    "65",
+    "67",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410036",
+   "descricao": "Descontos financeiros em nota fatura",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "62",
+    "66",
+    "75",
+    "76"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410037",
+   "descricao": "Importação os bens materiais sem incidência de IBS e CBS",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "95",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "410999",
+   "descricao": "Operações não onerosas sem previsão de tributação, não especificadas anteriormente",
+   "cst": "410",
+   "cstDescricao": "Imunidade e não incidência",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "57",
+    "62",
+    "63",
+    "65",
+    "66",
+    "67",
+    "75",
+    "76",
+    "77",
+    "83",
+    "91",
+    "93",
+    "95",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "510001",
+   "descricao": "Operações, sujeitas a diferimento, com energia elétrica, relativas à importação, geração, comercialização, distribuição e transmissão",
+   "cst": "510",
+   "cstDescricao": "Diferimento",
+   "nomenclatura": "NCM",
+   "tpRBSN": 2,
+   "documentos": [
+    "55",
+    "66",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "515001",
+   "descricao": "Operações, sujeitas a diferimento, com insumos agropecuários e aquícolas (Anexo IX)",
+   "cst": "515",
+   "cstDescricao": "Diferimento com redução de alíquota",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550001",
+   "descricao": "Exportações de bens materiais",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 4,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550002",
+   "descricao": "Regime de Trânsito",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550003",
+   "descricao": "Regimes de Depósito (art. 85)",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550004",
+   "descricao": "Regimes de Depósito (art. 87)",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 4,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550005",
+   "descricao": "Regimes de Depósito (art. 87, Parágrafo único)",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 4,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550006",
+   "descricao": "Regimes de Permanência Temporária com suspensão total",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550007",
+   "descricao": "Regimes de Aperfeiçoamento (Recof)",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550008",
+   "descricao": "Importação de bens para o Regime de Repetro-Temporário",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550009",
+   "descricao": "GNL-Temporário",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550010",
+   "descricao": "Repetro-Permanente",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550011",
+   "descricao": "Repetro-Industrialização",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550012",
+   "descricao": "Repetro-Nacional",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550013",
+   "descricao": "Repetro-Entreposto",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550014",
+   "descricao": "Zona de Processamento de Exportação",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 4,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550015",
+   "descricao": "Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550016",
+   "descricao": "Regime Especial de Incentivos para o Desenvolvimento da Infraestrutura",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550017",
+   "descricao": "Regime Tributário para Incentivo à Atividade Naval - Renaval (Art. 107, I)",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550018",
+   "descricao": "Desoneração da aquisição de bens de capital",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550019",
+   "descricao": "Importação de bem material por indústria incentivada para utilização na ZFM",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550020",
+   "descricao": "Áreas de livre comércio",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550021",
+   "descricao": "Industrialização destinada a exportações",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 4,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550022",
+   "descricao": "Regime Especial de Incentivos para a Produção de Hidrogênio de Baixa Emissão de Carbono (Rehidro)",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "91",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550023",
+   "descricao": "Operações com hidrocarbonetos líquidos derivados de petróleo não combustíveis ou de gás natural, inclusive nafta",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550024",
+   "descricao": "Regime Tributário para Incentivo à Atividade Naval - Renaval (Art. 107, II)",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550025",
+   "descricao": "Regime Tributário para Incentivo à Atividade Naval - Renaval (Art. 107, III)",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 1,
+   "documentos": [
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550026",
+   "descricao": "Regimes de admissão temporária com suspensão total do pagamento dos tributos (ZFM)",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550027",
+   "descricao": "Regimes de Aperfeiçoamento (Drawback)",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550028",
+   "descricao": "Regimes de Aperfeiçoamento (Admissão temporária)",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "550029",
+   "descricao": "Zona de Processamento de Exportação",
+   "cst": "550",
+   "cstDescricao": "Suspensão",
+   "nomenclatura": "NCM",
+   "tpRBSN": 4,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "620001",
+   "descricao": "Tributação monofásica sobre combustíveis",
+   "cst": "620",
+   "cstDescricao": "Tributação monofásica",
+   "nomenclatura": "NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "620002",
+   "descricao": "Tributação monofásica com responsabilidade pela retenção sobre combustíveis",
+   "cst": "620",
+   "cstDescricao": "Tributação monofásica",
+   "nomenclatura": "NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "620003",
+   "descricao": "Tributação monofásica com responsabilidade de retenção de tributos por terceiros",
+   "cst": "620",
+   "cstDescricao": "Tributação monofásica",
+   "nomenclatura": "NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55",
+    "96"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "620004",
+   "descricao": "Tributação monofásica sobre mistura de EAC com gasolina A em percentual superior ao obrigatório",
+   "cst": "620",
+   "cstDescricao": "Tributação monofásica",
+   "nomenclatura": "NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "620005",
+   "descricao": "Tributação monofásica sobre mistura de EAC com gasolina A em percentual inferior ao obrigatório",
+   "cst": "620",
+   "cstDescricao": "Tributação monofásica",
+   "nomenclatura": "NCM",
+   "tpRBSN": 9,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "620006",
+   "descricao": "Tributação monofásica sobre combustíveis cobrada anteriormente",
+   "cst": "620",
+   "cstDescricao": "Tributação monofásica",
+   "nomenclatura": "NCM",
+   "tpRBSN": 2,
+   "documentos": [
+    "55",
+    "65"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "620007",
+   "descricao": "Perecimento, deteriorização, roubo, furto ou extravio no regime monofásico",
+   "cst": "620",
+   "cstDescricao": "Tributação monofásica",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "800001",
+   "descricao": "Fusão, cisão ou incorporação",
+   "cst": "800",
+   "cstDescricao": "Transferência de crédito",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "800002",
+   "descricao": "Transferência de crédito do associado, inclusive as cooperativas singulares",
+   "cst": "800",
+   "cstDescricao": "Transferência de crédito",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "810001",
+   "descricao": "Crédito presumido de IBS sobre o valor apurado nos fornecimentos a partir da ZFM",
+   "cst": "810",
+   "cstDescricao": "Ajustes de IBS na ZFM",
+   "nomenclatura": "Não possui",
+   "tpRBSN": 0,
+   "documentos": [
+    "55"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "811001",
+   "descricao": "Anulação de Crédito por Saídas Imunes/Isentas",
+   "cst": "811",
+   "cstDescricao": "Ajustes",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "811002",
+   "descricao": "Débitos de notas fiscais não processadas na apuração",
+   "cst": "811",
+   "cstDescricao": "Ajustes",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "811003",
+   "descricao": "Desenquadramento do Simples Nacional",
+   "cst": "811",
+   "cstDescricao": "Ajustes",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "820001",
+   "descricao": "Documento com informações de fornecimento de serviços de planos de assistência à saúde elencados no art. 234 da Lei Complementar nº214, de 2025",
+   "cst": "820",
+   "cstDescricao": "Tributação em documento específico",
+   "nomenclatura": "NBS",
+   "tpRBSN": 9,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "820002",
+   "descricao": "Documento com informações de fornecimento de serviços de planos de assistência funerária",
+   "cst": "820",
+   "cstDescricao": "Tributação em documento específico",
+   "nomenclatura": "NBS",
+   "tpRBSN": 9,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "820003",
+   "descricao": "Documento com informações de fornecimento de serviços de planos de assistência à saúde de animais domésticos",
+   "cst": "820",
+   "cstDescricao": "Tributação em documento específico",
+   "nomenclatura": "NBS",
+   "tpRBSN": 9,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "820004",
+   "descricao": "Documento com informações de prestação de serviços de consursos de prognósticos",
+   "cst": "820",
+   "cstDescricao": "Tributação em documento específico",
+   "nomenclatura": "NBS",
+   "tpRBSN": 9,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "820005",
+   "descricao": "Documento com informações de alienação de bens imóveis",
+   "cst": "820",
+   "cstDescricao": "Tributação em documento específico",
+   "nomenclatura": "Não possui",
+   "tpRBSN": 0,
+   "documentos": [
+    "77"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "820006",
+   "descricao": "Documento com informações de fornecimento de serviços de exploração de via",
+   "cst": "820",
+   "cstDescricao": "Tributação em documento específico",
+   "nomenclatura": "NBS",
+   "tpRBSN": 0,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "820007",
+   "descricao": "Documento com informações de fornecimento de serviços financeiros",
+   "cst": "820",
+   "cstDescricao": "Tributação em documento específico",
+   "nomenclatura": "NBS",
+   "tpRBSN": 9,
+   "documentos": [
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "820008",
+   "descricao": "Documento com informações de fornecimento de serviço continuado, mas com tributação realizada em fatura anterior",
+   "cst": "820",
+   "cstDescricao": "Tributação em documento específico",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "62",
+    "66",
+    "75",
+    "76"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "820009",
+   "descricao": "Fornecimentos declarados e tributados em outro documento",
+   "cst": "820",
+   "cstDescricao": "Tributação em documento específico",
+   "nomenclatura": "NBS ou NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "62",
+    "66",
+    "67",
+    "75",
+    "76",
+    "91"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  },
+  {
+   "cClassTrib": "830001",
+   "descricao": "Documento com exclusão da BC da CBS e do IBS de energia elétrica fornecida pela distribuidora à UC",
+   "cst": "830",
+   "cstDescricao": "Exclusão de base de cálculo",
+   "nomenclatura": "NCM",
+   "tpRBSN": 0,
+   "documentos": [
+    "55",
+    "66"
+   ],
+   "inicioVigencia": "2026-01-01",
+   "fimVigencia": null
+  }
+ ],
+ "erros": [
+  {
+   "codigo": "VSN-000",
+   "titulo": "Erro de validação não categorizado",
+   "descricao": "O tipo de validação aplicado não possui uma categoria específica."
+  },
+  {
+   "codigo": "VSN-001",
+   "titulo": "Base de cálculo do Simples ausente",
+   "descricao": "A base de cálculo do Simples Nacional é obrigatória e não foi informada."
+  },
+  {
+   "codigo": "VSN-002",
+   "titulo": "Base de cálculo do Simples inválida (negativa/fora do formato)",
+   "descricao": "A base de cálculo informada é negativa ou não está no formato 13v2 (até 13 dígitos inteiros e até 2 casas decimais, sem notação científica)."
+  },
+  {
+   "codigo": "VSN-003",
+   "titulo": "Valor do Imposto Seletivo inválido (negativo/fora do formato)",
+   "descricao": "O valor do Imposto Seletivo (vIS) informado é negativo ou não está no formato 13v2 (até 13 dígitos inteiros e até 2 casas decimais, sem notação científica)."
+  },
+  {
+   "codigo": "VSN-004",
+   "titulo": "Alíquota pCBSSN ausente",
+   "descricao": "A alíquota efetiva de CBS do Simples Nacional (pCBSSN) é exigida para o cálculo do item e não foi informada."
+  },
+  {
+   "codigo": "VSN-005",
+   "titulo": "Alíquota pCBSSN inválida (negativa/fora do formato)",
+   "descricao": "A alíquota efetiva de CBS do Simples Nacional (pCBSSN) informada é negativa ou não está no formato aceito (até 3 dígitos inteiros e até 34 casas decimais, sem notação científica)."
+  },
+  {
+   "codigo": "VSN-006",
+   "titulo": "Alíquota pIBSSN ausente",
+   "descricao": "A alíquota efetiva de IBS do Simples Nacional (pIBSSN) é exigida para o cálculo do item e não foi informada."
+  },
+  {
+   "codigo": "VSN-007",
+   "titulo": "Alíquota pIBSSN inválida (negativa/fora do formato)",
+   "descricao": "A alíquota efetiva de IBS do Simples Nacional (pIBSSN) informada é negativa ou não está no formato aceito (até 3 dígitos inteiros e até 34 casas decimais, sem notação científica)."
+  },
+  {
+   "codigo": "VSN-010",
+   "titulo": "Número do item ausente",
+   "descricao": "O número (identificador) do item é obrigatório e não foi informado."
+  },
+  {
+   "codigo": "VSN-011",
+   "titulo": "Lista de itens vazia",
+   "descricao": "A lista de itens da operação é obrigatória e não pode estar vazia."
+  },
+  {
+   "codigo": "VSN-012",
+   "titulo": "Data do fato gerador ausente/inválida",
+   "descricao": "A data do fato gerador é obrigatória e deve estar no formato de data (YYYY-MM-DD)."
+  },
+  {
+   "codigo": "VSN-013",
+   "titulo": "Dado global obrigatório ausente",
+   "descricao": "Um campo global obrigatório da operação (id ou versao) não foi informado."
+  },
+  {
+   "codigo": "VSN-014",
+   "titulo": "Tipo de documento fiscal (tpDoc) ausente",
+   "descricao": "O tipo de documento fiscal (tpDoc) é obrigatório e não foi informado."
+  },
+  {
+   "codigo": "VSN-015",
+   "titulo": "Tipo de documento fiscal (tpDoc) não suportado",
+   "descricao": "O tipo de documento fiscal (tpDoc) informado não está habilitado para o cálculo do Simples Nacional na data do fato gerador. A habilitação de documentos é parametrizada em banco de dados (tabela de tipos de DFe do cálculo do Simples), conforme as NTs publicadas."
+  },
+  {
+   "codigo": "VSN-016",
+   "titulo": "Código de Regime Tributário (CRT) ausente/inválido",
+   "descricao": "O Código de Regime Tributário (CRT) é obrigatório e deve ser 1, 2, 3 ou 4."
+  },
+  {
+   "codigo": "VSN-017",
+   "titulo": "Tipo de regime do IBS/CBS (tpRegimeIBSCBS) inválido",
+   "descricao": "O tipo de regime de apuração do IBS/CBS (tpRegimeIBSCBS), quando informado, deve ser 1 ou 2."
+  },
+  {
+   "codigo": "VSN-018",
+   "titulo": "tpRegimeIBSCBS incompatível com o CRT",
+   "descricao": "A combinação de CRT e tpRegimeIBSCBS informada é incoerente (regras C21a-10/20/30 da NT 2026.005): CRT 1, 2 ou 4 não admite tpRegimeIBSCBS=2; CRT 3 não admite tpRegimeIBSCBS=1; CRT 4 não admite tpRegimeIBSCBS algum."
+  },
+  {
+   "codigo": "VSN-019",
+   "titulo": "Operação fora do escopo do cálculo do Simples Nacional",
+   "descricao": "A operação não é calculada por este endpoint: optante pelo regime regular do IBS/CBS (tpRegimeIBSCBS=1), MEI (CRT=4) ou regime normal puro (CRT=3 sem tpRegimeIBSCBS=2)."
+  },
+  {
+   "codigo": "VSN-020",
+   "titulo": "Código de Classificação Tributária (cClassTrib) ausente",
+   "descricao": "O código de classificação tributária do IBS/CBS (cClassTrib) é obrigatório e não foi informado."
+  },
+  {
+   "codigo": "VSN-021",
+   "titulo": "cClassTrib desconhecido ou fora de vigência",
+   "descricao": "O cClassTrib informado não existe ou não está vigente na data do fato gerador: o Tipo de Receita Bruta do Simples Nacional (tpRBSN) não pôde ser determinado."
+  },
+  {
+   "codigo": "VSN-022",
+   "titulo": "cClassTrib incompatível com o tpDoc",
+   "descricao": "O cClassTrib informado não é admissível para o tipo de documento fiscal (tpDoc) da operação."
+  },
+  {
+   "codigo": "VSN-023",
+   "titulo": "Código de Atividade do Simples Nacional incompatível com cClassTrib",
+   "descricao": "O código de atividade cAtivSN='90' (Operações não Tributáveis) é incompatível com cClassTrib cujo tpRBSN esteja entre 1 e 5 (regra UB14-90 da NT 2026.005)."
+  },
+  {
+   "codigo": "VSN-024",
+   "titulo": "Tipo de ente governamental (tpEnteGov) inválido",
+   "descricao": "O tipo de ente governamental (tpEnteGov), quando informado, deve ser 1 (União), 2 (Estado), 3 (Distrito Federal) ou 4 (Município). O campo é da operação — espelha a tag gCompraGov/tpEnteGov da identificação da nota (grupo B/ide do leiaute do DF-e) — e sua invalidade rejeita a operação inteira."
+  },
+  {
+   "codigo": "VSN-025",
+   "titulo": "Parametrização de compra governamental indisponível para a data",
+   "descricao": "A data do fato gerador está fora de todas as vigências do parâmetro de transição de alíquotas de compra governamental do Simples Nacional (NT 2026.005, seção 5.3.3; arts. 372 e 473 da LC 214/2025). Como o tpEnteGov é dado da operação, a falha rejeita a operação inteira."
+  },
+  {
+   "codigo": "VSN-026",
+   "titulo": "Parametrização do cálculo do Simples Nacional indisponível para a data",
+   "descricao": "Não há linha vigente, na data do fato gerador, em uma tabela de parametrização do cálculo do Simples Nacional (efeito do tipo de receita bruta ou matriz de regime de apuração). O cálculo nunca assume comportamento implícito: a parametrização deve ser corrigida por script de migração."
+  },
+  {
+   "codigo": "VSN-027",
+   "titulo": "cClassTrib sem tratamento implementado no cálculo do Simples Nacional",
+   "descricao": "A classificação tributária (cClassTrib) informada está vinculada, na data do fato gerador, a tratamento tributário marcado como ainda não implementado na Calculadora (indicador de ajuste do tratamento tributário). O item é reportado com o estado NAO_IMPLEMENTADO, sem cálculo e fora dos totais; a funcionalidade está prevista no roadmap e será disponibilizada em versão futura."
+  },
+  {
+   "codigo": "VSN-028",
+   "titulo": "Identificação do contribuinte (niContribuinte) ausente ou inválida",
+   "descricao": "A identificação do contribuinte emitente (niContribuinte) é obrigatória no cálculo assistido e deve ser um CNPJ alfanumérico válido: 14 caracteres (12 caracteres [A-Z0-9] e 2 dígitos verificadores), aceito com ou sem máscara. É por ela e pelo período de apuração da data do fato gerador que as alíquotas efetivas são obtidas na Tabela de Alíquotas Efetivas do Simples Nacional (NT 2026.005, seção 5.3.3). A falha rejeita a operação inteira."
+  },
+  {
+   "codigo": "VSN-029",
+   "titulo": "Alíquotas efetivas do Simples Nacional indisponíveis para o contribuinte no período de apuração",
+   "descricao": "Não há registro na Tabela de Alíquotas Efetivas do Simples Nacional para o contribuinte (niContribuinte) no período de apuração (AAAAMM) derivado da data do fato gerador. Sem as alíquotas efetivas o cálculo assistido não pode ser realizado; a operação inteira é rejeitada. Alternativa: o endpoint clássico, informando as alíquotas por item."
+  },
+  {
+   "codigo": "VSN-030",
+   "titulo": "Situação perante o Simples Nacional (opSimpNac) ausente ou inválida",
+   "descricao": "Na NFS-e, a situação do prestador perante o Simples Nacional (opSimpNac, DPS prest/regTrib) é obrigatória e deve ser 1 (não optante), 2 (MEI), 3 (ME/EPP) ou 4 (opção pendente)."
+  },
+  {
+   "codigo": "VSN-031",
+   "titulo": "Regime de apuração do IBS e da CBS no Simples (regApIBSCBSSN) incoerente ou inválido",
+   "descricao": "O regApIBSCBSSN (DPS prest/regTrib) deve ser 1 (IBS e CBS pelo Simples), 2 (CBS pelo Simples e IBS pelo regime regular) ou 3 (os dois pelo regime regular). É obrigatório com opSimpNac 3 ou 4 (regra 313 da NFS-e) e não pode ser informado com opSimpNac 1 ou 2."
+  },
+  {
+   "codigo": "VSN-032",
+   "titulo": "Regime de apuração dos tributos no Simples (regApTribSN) incoerente ou inválido",
+   "descricao": "O regApTribSN (DPS prest/regTrib) deve ser 1 (tributos federais e ISS pelo Simples), 2 (federais pelo Simples e ISS fora dele) ou 3 (federais e ISS fora). É obrigatório com opSimpNac 3 ou 4 (regra E0166, estendida pela NT 009) e não pode ser informado com opSimpNac 1 ou 2 (E0162)."
+  },
+  {
+   "codigo": "VSN-033",
+   "titulo": "Campo de regime não pertence ao documento",
+   "descricao": "O regime do emitente é informado no vocabulário do próprio documento: CRT e tpRegimeIBSCBS nos documentos com CRT (NF-e, NFC-e, CT-e, CT-e OS, BP-e, BP-e TM e NFCom); opSimpNac, regApIBSCBSSN e regApTribSN na NFS-e. Campo do outro vocabulário não pode ser informado."
+  },
+  {
+   "codigo": "VSN-034",
+   "titulo": "Número de itens não admitido pelo documento",
+   "descricao": "O documento admite um número máximo de itens (parametrizado em banco). A NFS-e tem exatamente 1 item: a DPS tem um só serviço, com um cTribNac e um cClassTrib."
+  },
+  {
+   "codigo": "VSN-035",
+   "titulo": "Imposto Seletivo não admitido pelo documento",
+   "descricao": "O documento não tem Imposto Seletivo (NFS-e): o valorImpostoSeletivo deve estar ausente ou ser zero."
+  },
+  {
+   "codigo": "VSN-036",
+   "titulo": "Tributação do ISSQN (tribISSQN) ausente ou inválida",
+   "descricao": "Na NFS-e, a tributação do ISSQN (tribISSQN) é obrigatória quando a atividade tem ISS no Simples e o regime calcula tributos, e deve ser 1 (operação tributável), 2 (imunidade), 3 (exportação de serviço) ou 4 (não incidência)."
+  },
+  {
+   "codigo": "VSN-037",
+   "titulo": "Retenção do ISSQN (tpRetISSQN) ausente ou inválida",
+   "descricao": "Na NFS-e, o tipo de retenção do ISSQN (tpRetISSQN) é obrigatório quando tribISSQN = 1, nas atividades com ISS no Simples, e deve ser 1 (não retido), 2 (retido pelo tomador) ou 3 (retido pelo intermediário)."
+  },
+  {
+   "codigo": "VSN-038",
+   "titulo": "Tipo de benefício municipal (tpBM) inválido",
+   "descricao": "Na NFS-e, o tipo de benefício municipal do ISS (tpBM), quando informado, deve ser 1 (isenção), 2 (redução da base em %), 3 (redução da base em R$) ou 4 (alíquota diferenciada). Ausente = sem benefício municipal."
+  },
+  {
+   "codigo": "VSN-039",
+   "titulo": "Alíquotas efetivas do contribuinte (aliquotasEfetivas) ausentes",
+   "descricao": "No cálculo não assistido, a linha de alíquotas efetivas do contribuinte no período (aliquotasEfetivas) é obrigatória, exceto quando o regime não calcula tributos (SOMENTE_RECEITA). A falha rejeita a operação inteira."
+  },
+  {
+   "codigo": "VSN-040",
+   "titulo": "Fator \"r\" (fatorR) ausente",
+   "descricao": "O fatorR da linha de alíquotas é exigido quando o item tem atividade sujeita ao fator \"r\" (a 09): é ele que decide entre o Anexo III (fator r igual ou superior a 28%) e o Anexo V."
+  },
+  {
+   "codigo": "VSN-041",
+   "titulo": "NCM e NBS simultâneos",
+   "descricao": "Informe NCM ou NBS, nunca ambos."
+  },
+  {
+   "codigo": "VSN-042",
+   "titulo": "NCM incompleto",
+   "descricao": "A classificação tributária exige um NCM completo com 8 caracteres."
+  },
+  {
+   "codigo": "VSN-043",
+   "titulo": "NBS incompleto",
+   "descricao": "A classificação tributária exige um NBS completo com 9 caracteres."
+  },
+  {
+   "codigo": "VSN-044",
+   "titulo": "Nomenclatura obrigatória",
+   "descricao": "Informe NCM ou NBS completo conforme exigido pela classificação tributária."
+  },
+  {
+   "codigo": "VSN-045",
+   "titulo": "Nomenclatura incompatível com o documento",
+   "descricao": "A nomenclatura informada é incompatível com o tipo de documento fiscal ou a classificação tributária."
+  },
+  {
+   "codigo": "VSN-046",
+   "titulo": "Nomenclatura não permitida",
+   "descricao": "A nomenclatura informada não é permitida para o tipo de documento fiscal."
+  },
+  {
+   "codigo": "VSN-047",
+   "titulo": "NCM não aplicável",
+   "descricao": "O NCM informado não está vinculado à classificação tributária."
+  },
+  {
+   "codigo": "VSN-048",
+   "titulo": "NBS não aplicável",
+   "descricao": "O NBS informado não está vinculado à classificação tributária."
+  },
+  {
+   "codigo": "VSN-049",
+   "titulo": "NCM desconhecido",
+   "descricao": "O NCM informado não existe ou não está vigente na data."
+  },
+  {
+   "codigo": "VSN-050",
+   "titulo": "NBS desconhecido",
+   "descricao": "O NBS informado não existe ou não está vigente na data."
+  },
+  {
+   "codigo": "VSN-051",
+   "titulo": "Formato de nomenclatura inválido",
+   "descricao": "NCM deve conter 8 ou NBS deve conter 9 dígitos ASCII, sem espaços ou símbolos."
+  },
+  {
+   "codigo": "VSN-999",
+   "titulo": "Falha técnica no cálculo do item",
+   "descricao": "Ocorreu uma falha técnica inesperada durante o cálculo do item."
+  }
+ ]
+}
