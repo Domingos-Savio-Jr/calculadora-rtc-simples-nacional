@@ -1,161 +1,118 @@
-# Calculadora de Tributos - Simples Nacional
+# SimplesRTC: CBS e IBS do Simples Nacional para contadores
 
-## Descrição do Projeto
+Interface web para calcular a **CBS** e o **IBS** (Reforma Tributária do Consumo, LC 214/2025) em operações de empresas do **Simples Nacional**. O cálculo é feito pela **Calculadora de Tributos oficial da Receita Federal**.
 
-API REST que realiza o cálculo da CBS e do IBS (Reforma Tributária do Consumo — LC 214/2025) nas operações do regime do simples nacional.
+Este repositório é um fork de [ReceitaFederal/calculadora-rtc-simples-nacional](https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional). A API oficial (Java/Spring Boot) continua intacta. O que o fork acrescenta é um site para o contador usar no dia a dia, sem montar JSON nem abrir o Swagger.
 
----
+> Projeto desenvolvido como desafio de portfólio da [DIO](https://www.dio.me/).
 
-## Público-Alvo
+![Tela de cálculo do SimplesRTC](docs/img/calcular.png)
 
-- Empresas de tecnologia
-- Desenvolvedores
-- Contribuintes em geral
+## Princípio: o cálculo é 100% oficial
 
----
+O site **não refaz nenhuma conta**. Ele:
+
+1. monta a requisição no contrato da API oficial (`POST /calculadora/observabilidade/simples-nacional/nao-assistido`);
+2. envia para a calculadora da Receita;
+3. exibe a resposta como veio: base de cálculo, alíquota aplicada, valores de CBS e IBS, valores pendentes/suspensos, memória de cálculo e erros de validação (`VSN-xxx`).
+
+A única transformação feita no navegador é converter a digitação brasileira (`1.234,56`) para o formato decimal do contrato (`1234.56`). Arredondamento, validação e regras ficam com a API oficial.
 
 ## Funcionalidades
 
-Todos os caminhos começam com `http://localhost:8082/api`. A lista completa, com esquemas e exemplos, está no Swagger (`http://localhost:8082/api/swagger-ui.html`).
+| Aba | O que faz | Fonte dos dados |
+|---|---|---|
+| **Calcular** | Formulário em 3 etapas (operação, alíquotas efetivas do PGDAS-D, itens). Mostra o total dividido entre CBS e IBS, o detalhe por item, a regra de alíquota aplicada e a memória de cálculo. Permite copiar o resumo, baixar o JSON e imprimir. | API oficial |
+| **Atividades** | Códigos `cAtivSN` vigentes na data, com anexo, fator "r" e documentos fiscais aceitos. | API oficial |
+| **Classificações** | Busca de `cClassTrib` por código ou descrição, com CST, NCM/NBS exigido e tipo de receita bruta (`tpRBSN`). | Banco oficial |
+| **Códigos de erro** | Significado de cada código `VSN-xxx`. | API oficial |
+| **Histórico** | Últimos 50 cálculos salvos no navegador, para reabrir ou conferir. | Local (navegador) |
+| **Configurações** | Endereço da API e status da conexão (versão da calculadora e do banco). | API oficial |
 
-| Funcionalidade | Endpoint |
-|---|---|
-| Cálculo do Simples Nacional com observabilidade (erros por item, sem interromper os demais) | `POST /calculadora/observabilidade/simples-nacional` |
-| Descrição de um código de erro `VSN-` | `GET /calculadora/observabilidade/simples-nacional/erros?codigo=VSN-001` |
-| Atividades do Simples Nacional vigentes em uma data, com filtros por anexo, tipo de documento e cClassTrib | `GET /calculadora/simples-nacional/atividades?data=AAAA-MM-DD` |
-| Consulta de uma atividade pelo código, vigente na data | `GET /calculadora/simples-nacional/atividades/{codigo}?data=AAAA-MM-DD` |
-| Informações de versão da aplicação, da base de dados e do ambiente | `GET /versao` |
-| Status da versão no perfil offline, comparado à instalação online | `GET /versao/status` (somente perfil `offline`) |
+Documentos atendidos: NF-e, NFC-e, CT-e, CT-e OS, BP-e, BP-e TM e NFCom (família **CRT**), além da **NFS-e**, cada um com seus próprios campos de regime.
 
+## Como rodar
 
----
+### Opção 1: Docker Compose (recomendada)
 
-## Requisitos
-
-### Requisitos do Sistema
-
-- **Java**: versão 25
-- **Maven**: não precisa ser instalado; o Maven Wrapper (`mvnw` / `mvnw.cmd`) baixa a versão necessária na primeira execução (requer internet)
-- **Git**: para clonar o repositório
-- **Sistema Operacional**: Windows, macOS ou Linux
-
-### Dependências Principais
-
-O projeto utiliza as seguintes tecnologias:
-
-- **Spring Boot 4.1.2**: Framework principal da aplicação web
-- **SQLite**: Banco de dados embarcado
-- **Flyway**: Migração e versionamento do banco de dados
-- **Springdoc OpenAPI 3.2.0**: Documentação interativa da API (especificação OpenAPI 3.1)
----
-
-## Instruções de Instalação
-
-### 1. Pré-requisitos
-
-Certifique-se de ter instalado o Java 25 ou superior e verifique as versões:
+Requer Docker. O build gera o banco SQLite oficial com os scripts Flyway publicados pela Receita.
 
 ```bash
-# Verificar versão do Java
-java -version
-```
-
-### 2. Clonar o Repositório
-
-```bash
-git clone https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional.git
+git clone https://github.com/Domingos-Savio-Jr/calculadora-rtc-simples-nacional.git
 cd calculadora-rtc-simples-nacional
+docker compose up --build
 ```
 
-### 3. Gerar o Banco de Dados (obrigatório)
+- Site: <http://localhost:8080>
+- API oficial: <http://localhost:8082/api> (Swagger em `/api/swagger-ui.html`)
 
-O perfil `offline` lê o banco `./calculadora/db/calculadora-pro.db`, definido por `application.db.filename` em `application-offline.yml`. O caminho é relativo à raiz do projeto e o banco é aberto em modo somente leitura.
+### Opção 2: sem Docker
 
-> **Atenção:** use os scripts SQL para gerar o arquivo do Banco de Dados localizados no repositório https://github.com/ReceitaFederal/calculadora-rtc-regime-regular
-
-> **Atenção:** a aplicação só funciona se o banco estiver gerado. Sem ele, o perfil offline não inicia.
-
-Copie para a raiz deste projeto a pasta flyway/ presente no repositório https://github.com/ReceitaFederal/calculadora-rtc-regime-regular
-
-**Linux/macOS:**
+Requer Java 25 e Python 3.
 
 ```bash
-mkdir -p ./calculadora/db
-./mvnw flyway:migrate -Dflyway.configFiles=./flyway/flyway-pro.conf --batch-mode --errors
-```
+# 1. Banco oficial (scripts do repositório calculadora-rtc-regime-regular)
+git clone --depth 1 https://github.com/ReceitaFederal/calculadora-rtc-regime-regular.git /tmp/regime-regular
+cp -r /tmp/regime-regular/flyway .
+mkdir -p calculadora/db
+./mvnw flyway:migrate -Dflyway.configFiles=./flyway/flyway-pro.conf --batch-mode
 
-**Windows:**
-
-```bat
-mkdir calculadora\db
-mvnw.cmd flyway:migrate -Dflyway.configFiles=flyway\flyway-pro.conf --batch-mode --errors
-```
-
-Confirme que o arquivo foi criado com `ls -lah ./calculadora/db/calculadora-pro.db` (Linux/macOS) ou `dir calculadora\db\calculadora-pro.db` (Windows).
-
-### 4. Compilar e Executar os Testes
-
-Os testes exigem o banco gerado no passo 3, pois a maioria são testes de integração com o perfil `testes`.
-
-Executar todos os testes com relatório de cobertura (JaCoCo):
-
-**Linux/macOS:**
-
-```bash
-./mvnw clean test jacoco:report
-```
-
-**Windows:**
-
-```bat
-mvnw.cmd clean test jacoco:report
-```
-
-O relatório de cobertura fica em `target/site/jacoco/index.html`.
-
-### 5. Executar a Aplicação com perfil Offline (spring-boot:run)
-
-**Linux/macOS:**
-
-```bash
-./mvnw spring-boot:run -Dspring-boot.run.profiles=offline
-```
-
-**Windows:**
-
-```bat
-mvnw.cmd spring-boot:run "-Dspring-boot.run.profiles=offline"
-```
-
-A API estará disponível em `http://localhost:8082/api`; as métricas ficam disponíveis em `http://localhost:9103/metrics`.
-
-### 6. Gerar o JAR e Executar com java -jar (perfil offline)
-
-**Linux/macOS:**
-
-```bash
-./mvnw clean package
+# 2. API oficial (porta 8082)
+./mvnw clean package -DskipTests
 java -Dspring.profiles.active=offline -jar target/api-simples-nacional.jar
+
+# 3. Site (porta 4200, já liberada no CORS padrão da API)
+cd web && python3 -m http.server 4200
 ```
 
-**Windows:**
+Acesse <http://localhost:4200>.
 
-```bat
-mvnw.cmd clean package
-java "-Dspring.profiles.active=offline" -jar target\api-simples-nacional.jar
+### Atualizar o catálogo de classificações
+
+Quando a Receita publicar uma nova versão do banco, regenere o catálogo usado nas listas de seleção (com a API rodando):
+
+```bash
+python3 scripts/gerar-catalogo.py
 ```
 
-Execute o JAR a partir da raiz do projeto, para que `./calculadora/db` seja encontrado.
+O script lê o banco em modo somente leitura e aplica o mesmo filtro do repositório oficial (`ClassificacaoTributariaSimplesRepository`: só o grupo da CBS).
 
----
+## Estrutura do que foi adicionado
 
-## Referências
+```
+web/
+  index.html            abas e formulário
+  css/estilo.css        identidade visual (CBS em azul, IBS em âmbar)
+  js/api.js             cliente da API oficial
+  js/calcular.js        monta a requisição e exibe a resposta
+  js/consultas.js       atividades, classificações, erros, configurações
+  js/historico.js       histórico local
+  data/catalogo.json    gerado do banco oficial
+  nginx.conf            proxy /api → API (Docker Compose)
+scripts/gerar-catalogo.py
+Dockerfile              API oficial + banco gerado no build
+docker-compose.yml      API + site
+.github/workflows/pages.yml   publica web/ no GitHub Pages
+```
 
-- [Code of conduct](https://www.contributor-covenant.org)
-- [MIT license](https://choosealicense.com/licenses/mit/)
-- [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
-- [Semantic Versioning](https://semver.org/lang/pt-BR/)
+O código Java da Receita não foi alterado.
 
-## Licença
+## Limites (herdados da calculadora oficial)
 
-Este projeto é distribuído sob a licença especificada no arquivo [LICENSE](LICENSE).
+- O cálculo no Simples Nacional vale para fatos geradores a partir de **01/01/2027**.
+- A calculadora **não substitui o PGDAS-D**: as alíquotas efetivas de CBS e IBS do período, que dependem da receita bruta dos últimos 12 meses (RBT12), precisam ser copiadas dele.
+- Veja o [ROADMAP](ROADMAP.md) oficial para as próximas entregas da Receita.
+
+## Próximos passos
+
+- [ ] Hospedar a API para uso sem instalação (com autenticação e controle de acesso).
+- [ ] Cadastro de clientes do escritório com a linha de alíquotas de cada mês.
+- [ ] Importação de XML de NF-e/NFS-e para preencher os itens.
+- [ ] Testes com contadores e ajuste de usabilidade.
+
+## Créditos e licença
+
+- Calculadora, regras e banco de dados: **Receita Federal do Brasil / Serpro**, licença MIT. A documentação original está em [docs/README-receita.md](docs/README-receita.md).
+- Interface web (pasta `web/`, `scripts/`, Docker): Domingos Sávio da Silva Júnior, também sob licença MIT.
+
+Os resultados vêm da calculadora oficial, mas este projeto não é um produto da Receita Federal. Confira sempre com a legislação vigente e com o PGDAS-D.

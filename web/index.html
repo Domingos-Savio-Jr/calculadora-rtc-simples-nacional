@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SimplesRTC: CBS e IBS do Simples Nacional</title>
+  <meta name="description" content="Interface para contadores calcularem a CBS e o IBS de operações do Simples Nacional com a calculadora oficial da Receita Federal.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E6B56'/%3E%3Crect x='7' y='9' width='11' height='14' rx='2' fill='%232E5BA6'/%3E%3Crect x='14' y='9' width='11' height='14' rx='2' fill='%23F0B24A' opacity='.95'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo__marca">
+      <span class="marca__simbolo" aria-hidden="true"><i class="cbs"></i><i class="ibs"></i></span>
+      <div>
+        <strong class="marca__nome">SimplesRTC</strong>
+        <span class="marca__sub">CBS e IBS do Simples Nacional, pela calculadora oficial da Receita Federal</span>
+      </div>
+    </div>
+    <button class="status-api" id="status-api" type="button" data-aba-alvo="configuracoes" title="Ver conexão com a API">
+      <span class="status-api__ponto" aria-hidden="true"></span>
+      <span id="status-api-texto">Verificando API…</span>
+    </button>
+  </header>
+
+  <nav class="abas" role="tablist" aria-label="Seções">
+    <button role="tab" id="aba-calcular" aria-controls="painel-calcular" aria-selected="true">Calcular</button>
+    <button role="tab" id="aba-atividades" aria-controls="painel-atividades" aria-selected="false" tabindex="-1">Atividades</button>
+    <button role="tab" id="aba-classificacoes" aria-controls="painel-classificacoes" aria-selected="false" tabindex="-1">Classificações</button>
+    <button role="tab" id="aba-erros" aria-controls="painel-erros" aria-selected="false" tabindex="-1">Códigos de erro</button>
+    <button role="tab" id="aba-historico" aria-controls="painel-historico" aria-selected="false" tabindex="-1">Histórico</button>
+    <button role="tab" id="aba-configuracoes" aria-controls="painel-configuracoes" aria-selected="false" tabindex="-1">Configurações</button>
+  </nav>
+
+  <main id="conteudo">
+
+    <!-- ============ CALCULAR ============ -->
+    <section class="painel painel--calcular" role="tabpanel" id="painel-calcular" aria-labelledby="aba-calcular">
+      <form class="formulario" id="form-operacao" novalidate>
+
+        <fieldset class="etapa">
+          <legend><span class="etapa__n">1</span> Operação</legend>
+          <div class="grade grade--3">
+            <label class="campo">
+              <span>Data do fato gerador</span>
+              <input type="date" name="data" required min="2027-01-01" value="2027-01-15">
+              <small>O cálculo no Simples vale a partir de 01/01/2027.</small>
+            </label>
+            <label class="campo">
+              <span>Documento fiscal</span>
+              <select name="tpDoc" id="campo-tpDoc" required></select>
+            </label>
+            <label class="campo">
+              <span>Identificação (opcional)</span>
+              <input type="text" name="id" placeholder="Ex.: NF 1234 – Padaria Boa Massa" maxlength="80">
+            </label>
+          </div>
+
+          <div class="grade grade--3" data-familia="CRT">
+            <label class="campo">
+              <span>Regime do emitente (CRT)</span>
+              <select name="CRT">
+                <option value="1">1 – Simples Nacional</option>
+                <option value="2">2 – Simples, excesso de sublimite</option>
+                <option value="3">3 – Regime normal</option>
+                <option value="4">4 – MEI</option>
+              </select>
+            </label>
+            <label class="campo">
+              <span>Regime do IBS e da CBS</span>
+              <select name="tpRegimeIBSCBS">
+                <option value="">Não informado</option>
+                <option value="1">1 – Optou pelo regime regular</option>
+                <option value="2">2 – Opção pelo Simples pendente</option>
+              </select>
+            </label>
+            <label class="campo">
+              <span>Compra governamental</span>
+              <select name="tpEnteGov" data-ente-gov>
+                <option value="">Não é compra governamental</option>
+                <option value="1">União</option>
+                <option value="2">Estado</option>
+                <option value="3">Distrito Federal</option>
+                <option value="4">Município</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="grade grade--3" data-familia="NFSE" hidden>
+            <label class="campo">
+              <span>Situação no Simples (opSimpNac)</span>
+              <select name="opSimpNac">
+                <option value="3">3 – ME/EPP optante</option>
+                <option value="4">4 – Opção pendente</option>
+                <option value="2">2 – MEI</option>
+                <option value="1">1 – Não optante</option>
+              </select>
+            </label>
+            <label class="campo" data-so-optante>
+              <span>Apuração do IBS e da CBS</span>
+              <select name="regApIBSCBSSN">
+                <option value="1">1 – IBS e CBS pelo Simples</option>
+                <option value="2">2 – CBS pelo Simples, IBS pelo regular</option>
+                <option value="3">3 – Os dois pelo regime regular</option>
+              </select>
+            </label>
+            <label class="campo" data-so-optante>
+              <span>Apuração dos tributos federais e ISS</span>
+              <select name="regApTribSN">
+                <option value="1">1 – Federais e ISS pelo Simples</option>
+                <option value="2">2 – Federais pelo Simples, ISS fora</option>
+                <option value="3">3 – Federais e ISS fora do Simples</option>
+              </select>
+            </label>
+            <label class="campo">
+              <span>Compra governamental</span>
+              <select name="tpEnteGov" data-ente-gov disabled>
+                <option value="">Não é compra governamental</option>
+                <option value="1">União</option>
+                <option value="2">Estado</option>
+                <option value="3">Distrito Federal</option>
+                <option value="4">Município</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset class="etapa" id="etapa-aliquotas">
+          <legend><span class="etapa__n">2</span> Alíquotas efetivas do período</legend>
+          <p class="etapa__ajuda">Copie do PGDAS-D a linha de alíquotas efetivas de CBS e IBS do contribuinte, em pontos percentuais. Preencha só os anexos que as atividades da nota usam.</p>
+          <div class="interruptores">
+            <label class="campo campo--fator">
+              <span>Fator “r”</span>
+              <select name="fatorR">
+                <option value="">Não informado</option>
+                <option value="true">Igual ou superior a 28% (Anexo III)</option>
+                <option value="false">Inferior a 28% (Anexo V)</option>
+              </select>
+              <small>Exigido quando algum item é da atividade 09.</small>
+            </label>
+            <label class="interruptor">
+              <input type="checkbox" name="impedimentoSublimite">
+              <span>Impedido de recolher IBS e ISS pelo Simples (sublimite)</span>
+            </label>
+          </div>
+          <div class="tabela-aliquotas" role="table" aria-label="Alíquotas efetivas por anexo">
+            <div class="ta__cab" role="row">
+              <span role="columnheader">Anexo</span>
+              <span role="columnheader" class="cor-cbs">CBS %</span>
+              <span role="columnheader" class="cor-ibs">IBS %</span>
+              <span role="columnheader" class="cor-cbs">CBS % sem redistr. do ISS</span>
+              <span role="columnheader" class="cor-ibs">IBS % sem redistr. do ISS</span>
+            </div>
+            <div id="linhas-anexos"></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="etapa">
+          <legend><span class="etapa__n">3</span> Itens da nota</legend>
+          <div id="lista-itens"></div>
+          <button type="button" class="botao botao--secundario" id="adicionar-item">Adicionar item</button>
+          <p class="aviso aviso--alerta" id="aviso-max-itens" hidden></p>
+        </fieldset>
+
+        <div class="acoes-form">
+          <button type="submit" class="botao botao--primario" id="botao-calcular">Calcular CBS e IBS</button>
+          <button type="button" class="botao botao--texto" id="carregar-exemplo">Preencher com um exemplo</button>
+          <button type="button" class="botao botao--texto" id="limpar-form">Limpar</button>
+        </div>
+      </form>
+
+      <aside class="resultado" id="resultado" aria-live="polite" aria-label="Resultado do cálculo">
+        <div class="resultado__vazio">
+          <h2>O resultado aparece aqui</h2>
+          <p>Preencha a operação e clique em <strong>Calcular CBS e IBS</strong>. Os valores vêm da calculadora oficial da Receita Federal; este site não refaz nenhuma conta.</p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- ============ ATIVIDADES ============ -->
+    <section class="painel" role="tabpanel" id="painel-atividades" aria-labelledby="aba-atividades" hidden>
+      <header class="painel__cab">
+        <h1>Atividades do Simples Nacional</h1>
+        <p>Códigos cAtivSN vigentes na data, com o anexo e os documentos fiscais em que cada um é aceito.</p>
+      </header>
+      <form class="filtros" id="form-atividades">
+        <label class="campo"><span>Data</span><input type="date" name="data" value="2027-01-15" min="2027-01-01"></label>
+        <label class="campo"><span>Documento fiscal</span><select name="tpDoc" data-lista-docs data-opcao-todos></select></label>
+        <label class="campo"><span>Classificação (cClassTrib)</span><input name="cClassTrib" inputmode="numeric" maxlength="6" placeholder="Opcional" list="lista-cclasstrib"></label>
+        <button class="botao botao--primario" type="submit">Consultar</button>
+      </form>
+      <div id="saida-atividades" class="saida-consulta"></div>
+    </section>
+
+    <!-- ============ CLASSIFICAÇÕES ============ -->
+    <section class="painel" role="tabpanel" id="painel-classificacoes" aria-labelledby="aba-classificacoes" hidden>
+      <header class="painel__cab">
+        <h1>Classificações tributárias (cClassTrib)</h1>
+        <p>O cClassTrib define o tipo de receita bruta do Simples (tpRBSN) e, com ele, se o item entra na base de cálculo.</p>
+      </header>
+      <form class="filtros" id="form-classificacoes" role="search">
+        <label class="campo campo--largo"><span>Buscar</span><input type="search" name="busca" placeholder="Código ou descrição, ex.: 200028 ou educação"></label>
+        <label class="campo"><span>Documento fiscal</span><select name="tpDoc" data-lista-docs data-opcao-todos></select></label>
+        <label class="campo"><span>Tipo de receita bruta</span><select name="tpRBSN" id="filtro-tprbsn"><option value="">Todos</option></select></label>
+      </form>
+      <div id="saida-classificacoes" class="saida-consulta"></div>
+    </section>
+
+    <!-- ============ ERROS ============ -->
+    <section class="painel" role="tabpanel" id="painel-erros" aria-labelledby="aba-erros" hidden>
+      <header class="painel__cab">
+        <h1>Códigos de erro (VSN)</h1>
+        <p>O que cada código de validação da calculadora significa e como corrigir a entrada.</p>
+      </header>
+      <form class="filtros" id="form-erros" role="search">
+        <label class="campo campo--largo"><span>Buscar</span><input type="search" name="busca" placeholder="Ex.: VSN-040 ou fator r"></label>
+      </form>
+      <div id="saida-erros" class="saida-consulta"></div>
+    </section>
+
+    <!-- ============ HISTÓRICO ============ -->
+    <section class="painel" role="tabpanel" id="painel-historico" aria-labelledby="aba-historico" hidden>
+      <header class="painel__cab painel__cab--acoes">
+        <div>
+          <h1>Histórico de cálculos</h1>
+          <p>Os últimos 50 cálculos ficam salvos só neste navegador.</p>
+        </div>
+        <button class="botao botao--texto" id="limpar-historico" type="button">Apagar histórico</button>
+      </header>
+      <div id="saida-historico" class="saida-consulta"></div>
+    </section>
+
+    <!-- ============ CONFIGURAÇÕES ============ -->
+    <section class="painel" role="tabpanel" id="painel-configuracoes" aria-labelledby="aba-configuracoes" hidden>
+      <header class="painel__cab">
+        <h1>Configurações</h1>
+        <p>Endereço da API oficial que faz os cálculos.</p>
+      </header>
+      <form class="filtros" id="form-config">
+        <label class="campo campo--largo">
+          <span>Endereço da API</span>
+          <input type="url" name="api" required placeholder="http://localhost:8082/api">
+          <small>Com o Docker Compose do projeto, use <code>/api</code>. Rodando o JAR direto, use <code>http://localhost:8082/api</code>.</small>
+        </label>
+        <button class="botao botao--primario" type="submit">Salvar e testar</button>
+      </form>
+      <div id="saida-config" class="saida-consulta"></div>
+
+      <div class="sobre">
+        <h2>Como o cálculo funciona</h2>
+        <p>Este site é uma interface. Ele monta a requisição, envia para a <a href="https://github.com/ReceitaFederal/calculadora-rtc-simples-nacional" target="_blank" rel="noopener">Calculadora de Tributos do Simples Nacional</a> publicada pela Receita Federal e exibe a resposta. Bases, alíquotas aplicadas, valores, memória de cálculo e validações vêm da API oficial, sem ajustes.</p>
+        <p>A calculadora não substitui o PGDAS-D: as alíquotas efetivas de CBS e IBS do período, que dependem da receita bruta dos últimos 12 meses, precisam ser informadas a partir dele.</p>
+        <p class="sobre__versao" id="sobre-versao"></p>
+      </div>
+    </section>
+  </main>
+
+  <datalist id="lista-cclasstrib"></datalist>
+  <template id="tpl-item">
+    <div class="item" data-item>
+      <div class="item__cab">
+        <strong class="item__titulo">Item <span data-numero></span></strong>
+        <button type="button" class="botao botao--texto botao--pequeno" data-remover>Remover</button>
+      </div>
+      <div class="grade grade--item">
+        <label class="campo campo--atividade">
+          <span>Atividade (cAtivSN)</span>
+          <select name="cAtivSN" data-atividade><option value="">Carregando…</option></select>
+        </label>
+        <label class="campo campo--cclass">
+          <span>cClassTrib</span>
+          <input name="cClassTrib" inputmode="numeric" maxlength="6" list="lista-cclasstrib" placeholder="000001" required>
+          <small data-desc-class></small>
+        </label>
+        <div class="campo campo--nomenclatura">
+          <span id="rot-nom-__ID__">Código do produto ou serviço</span>
+          <div class="nomenclatura">
+            <select name="tipoNomenclatura" aria-label="Tipo de código">
+              <option value="ncm">NCM</option>
+              <option value="nbs">NBS</option>
+            </select>
+            <input name="nomenclatura" inputmode="numeric" maxlength="9" placeholder="Sem pontos" aria-labelledby="rot-nom-__ID__">
+          </div>
+          <small data-dica-nomenclatura>NCM para bens, NBS para serviços.</small>
+        </div>
+        <label class="campo">
+          <span>Base de cálculo (R$)</span>
+          <input name="baseCalculo" inputmode="decimal" placeholder="0,00" required>
+          <small data-so-crt>vProd + frete + seguro + outros − desconto, sem o IS.</small>
+          <small data-so-nfse hidden>Receita bruta do serviço (vReceitaBrutaSN).</small>
+        </label>
+        <label class="campo" data-so-crt>
+          <span>Imposto Seletivo (R$)</span>
+          <input name="valorImpostoSeletivo" inputmode="decimal" value="0,00">
+        </label>
+        <label class="campo" data-so-nfse hidden>
+          <span>Tributação do ISSQN</span>
+          <select name="tribISSQN">
+            <option value="">Não informado</option>
+            <option value="1">1 – Operação tributável</option>
+            <option value="2">2 – Imunidade</option>
+            <option value="3">3 – Exportação de serviço</option>
+            <option value="4">4 – Não incidência</option>
+          </select>
+        </label>
+        <label class="campo" data-so-nfse hidden>
+          <span>Retenção do ISSQN</span>
+          <select name="tpRetISSQN">
+            <option value="">Não informado</option>
+            <option value="1">1 – Não retido</option>
+            <option value="2">2 – Retido pelo tomador</option>
+            <option value="3">3 – Retido pelo intermediário</option>
+          </select>
+        </label>
+        <label class="campo" data-so-nfse hidden>
+          <span>Benefício municipal do ISS</span>
+          <select name="tpBM">
+            <option value="">Sem benefício</option>
+            <option value="1">1 – Isenção</option>
+            <option value="2">2 – Redução da base em %</option>
+            <option value="3">3 – Redução da base em R$</option>
+            <option value="4">4 – Alíquota diferenciada</option>
+          </select>
+        </label>
+      </div>
+    </div>
+  </template>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

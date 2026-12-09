@@ -25,3 +25,8 @@ replay_pid*
 
 # Build
 .mirror-manifest
+
+# Gerados localmente (banco oficial e scripts copiados do calculadora-rtc-regime-regular)
+calculadora/
+flyway/
+target/
