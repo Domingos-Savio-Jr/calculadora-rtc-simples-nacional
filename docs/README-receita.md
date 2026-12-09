@@ -158,4 +158,4 @@ Execute o JAR a partir da raiz do projeto, para que `./calculadora/db` seja enco
 
 ## Licença
 
-Este projeto é distribuído sob a licença especificada no arquivo [LICENSE](LICENSE).
+Este projeto é distribuído sob a licença especificada no arquivo [LICENSE](../LICENSE).
